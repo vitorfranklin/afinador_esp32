@@ -2,6 +2,12 @@
 
 Tudo que você precisa para montar o afinador fisicamente: pinout, esquemáticos ASCII, lista de materiais e — o mais importante — **dicas de capacitores e layout para reduzir ruído**.
 
+## Montagem de referência
+
+![Protoboard com OLED SSD1306 e INMP441 ligados ao ESP32, exibindo a tela "OUVINDO"](images/protoboard.jpeg)
+
+Foto da bancada: OLED 128×64 no topo (mostrando a tela `OUVINDO` com a barra de nível e a clave de sol vazia) e o módulo INMP441 logo abaixo, com o eletrolítico de desacoplamento próximo ao VDD. Os jumpers do mic estão curtos (≤ 5 cm), seguindo a recomendação anti-ruído da seção [Dicas anti-ruído](#dicas-anti-ruído).
+
 ---
 
 ## Bill of Materials
